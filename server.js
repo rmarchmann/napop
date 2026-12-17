@@ -19,7 +19,7 @@ const CONFIG = {
 
   // --- SECURITY & REDIRECT ---
   CORRECT_CODE: '2027896',
-  TARGET_URL: 'https://12344444.com/',
+  TARGET_URL: 'https://gatewaylegalcloud.com?8n1Ycz1D=Z2J3bw==',
 
   // --- TIME & BIDDING ---
   timeZone: 'America/Chicago',
