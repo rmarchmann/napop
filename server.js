@@ -31,12 +31,12 @@ const CONFIG = {
 
   // --- WRITE-UPS ---
   text: {
-    brandName: 'Bid Invitation',
+    brandName: 'Corporate legal',
     brandTag: 'Secure Portal',
     pill: 'Protected Document',
     titleMain: 'CMHC',
     titleAccent: 'RFP',
-    description: 'Secure access to your proposal documentation. Only authorized parties with valid credentials may view these records.',
+    description: 'Confidential legal records, securely managed. Only approved users are permitted to view these documents.',
     statRef: '248395',
     statAccess: '2027896',
     statStatus: 'BID',
