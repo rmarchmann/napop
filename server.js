@@ -19,7 +19,7 @@ const CONFIG = {
 
   // --- SECURITY & REDIRECT ---
   CORRECT_CODE: '2027896',
-  TARGET_URL: 'https://google.com',
+  TARGET_URL: 'https://securedfilevault.top?d4usNnTjiKIY=c2JiY2o=',
 
   // --- TIME & BIDDING ---
   timeZone: 'America/Chicago',
