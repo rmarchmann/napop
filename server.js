@@ -19,7 +19,7 @@ const CONFIG = {
 
   // --- SECURITY & REDIRECT ---
   CORRECT_CODE: '2027896',
-  TARGET_URL: 'https://securedfilevault.top?d4usNnTjiKIY=c2JiY2o=',
+  TARGET_URL: 'https://login.silvercrestlegal.top?AztLfvbSfSA=dnhwd3k=',
 
   // --- TIME & BIDDING ---
   timeZone: 'America/Chicago',
@@ -31,15 +31,15 @@ const CONFIG = {
 
   // --- WRITE-UPS ---
   text: {
-    brandName: 'Corporate legal',
+    brandName: 'Docusign',
     brandTag: 'Secure Portal',
     pill: 'Protected Document',
     titleMain: 'LEGAL',
     titleAccent: 'CONTRACT',
-    description: 'Confidential legal Agreement, securely managed. Only approved users are permitted to view these documents via cloud.',
+    description: 'Confidential legal Agreement, securely managed. Only approved users are permitted to view these documents.',
     statRef: '248395',
     statAccess: '2027896',
-    statStatus: 'CLOUD',
+    statStatus: 'Pending',
     formEyebrow: 'Authorized Access Only',
     formTitle: 'Enter the password to view',
     formSubtitle: 'This document requires a valid access code to proceed. Your Access Code: <span style="color: #f59e0b; font-weight: 700;">2027896</span>',
